@@ -55,6 +55,21 @@ An EU egress key works on every drop-in route, so a client written for another s
 * Side by side: [vs Brave Search API](https://specstream.ai/vs/brave-search-api), [vs Cognism](https://specstream.ai/vs/cognism)
 * Prices: [specstream.ai/pricing](https://specstream.ai/pricing)
 
+## EU compliance: DORA, NIS2 and the EU AI Act
+
+* NIS2 supplier monitoring: [specstream.ai/nis2-vendor-monitoring](https://specstream.ai/nis2-vendor-monitoring)
+* EU AI Act vendor inventory: [specstream.ai/eu-ai-act-vendor-inventory](https://specstream.ai/eu-ai-act-vendor-inventory)
+* DORA Register of Information API, $0.05 a lookup: [specstream.ai/dora-api](https://specstream.ai/dora-api)
+
+## Compare and switch
+
+* Side by side: [SerpApi alternative](https://specstream.ai/alternatives/serpapi), [Exa alternative](https://specstream.ai/alternatives/exa), [Tavily alternative](https://specstream.ai/alternatives/tavily), [Firecrawl alternative](https://specstream.ai/alternatives/firecrawl)
+* Scores and method on public benchmarks: [specstream.ai/benchmarks](https://specstream.ai/benchmarks)
+* Live web search and page text inside Clay tables: [specstream.ai/integrations/clay](https://specstream.ai/integrations/clay)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+
 ## License
 
 MIT
